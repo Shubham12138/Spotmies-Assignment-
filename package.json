@@ -1,0 +1,29 @@
+{
+  "name": "erc721-rental-marketplace",
+  "version": "1.0.0",
+  "description": "ERC721 Game Asset Rental Marketplace",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "setup:local": "hardhat run scripts/setup-local.js --network localhost",
+    "frontend": "cd frontend && npm start",
+    "backend": "cd backend && npm run dev"
+  },
+  "keywords": ["solidity", "ethereum", "nft", "rental", "marketplace"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
+
